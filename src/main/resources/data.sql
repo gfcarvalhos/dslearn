@@ -20,3 +20,8 @@ INSERT INTO tb_offer (edition, start_moment, end_moment, course_id) VALUES ('2.0
 
 INSERT INTO tb_notification (text, moment, route, user_id) VALUES ('Bem-vindo', TIMESTAMP WITH TIME ZONE '2020-11-20T03:10:00Z', '/id', 1);
 INSERT INTO tb_notification (text, moment, read, route, user_id) VALUES ('Dados atualizados', TIMESTAMP WITH TIME ZONE '2020-11-20T03:10:00Z', true, '/id', 2);
+
+INSERT INTO tb_resource (tittle, description, position, img_uri, type, offer_id) VALUES ('Trilha HTML', 'Trilha de frontend inicial', 1, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNw9-P3k2Nvdx_j2_0lcWlGFb5BujTcU7oaxoY-I2xqw&s=10', 1, 1);
+INSERT INTO tb_resource (tittle, description, position, img_uri, type, offer_id) VALUES ('Forum', 'Tire suas dúvidas', 2, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNw9-P3k2Nvdx_j2_0lcWlGFb5BujTcU7oaxoY-I2xqw&s=10', 2, 1);
+INSERT INTO tb_resource (tittle, description, position, img_uri, type, offer_id) VALUES ('Lives', 'Lives disponíves', 3, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNw9-P3k2Nvdx_j2_0lcWlGFb5BujTcU7oaxoY-I2xqw&s=10', 0, 1);
+
