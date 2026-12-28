@@ -3,6 +3,8 @@ package com.gabrielsilva.dslearn.entities;
 import com.gabrielsilva.dslearn.entities.enums.ResourceType;
 import jakarta.persistence.*;
 
+import java.util.ArrayList;
+import java.util.List;
 import java.util.Objects;
 
 @Entity
@@ -12,7 +14,7 @@ public class Resource {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
     private Long id;
-    private String tittle;
+    private String title;
     private String description;
     private Integer position;
     private String imgUri;
@@ -22,11 +24,14 @@ public class Resource {
     @JoinColumn(name = "offer_id")
     private Offer offer;
 
+    @OneToMany(mappedBy = "resource")
+    private List<Section> sections = new ArrayList<>();
+
     public Resource(){}
 
-    public Resource(Long id, String tittle, String description, Integer position, String imgUri, ResourceType type, Offer offer) {
+    public Resource(Long id, String title, String description, Integer position, String imgUri, ResourceType type, Offer offer) {
         this.id = id;
-        this.tittle = tittle;
+        this.title = title;
         this.description = description;
         this.position = position;
         this.imgUri = imgUri;
@@ -42,12 +47,12 @@ public class Resource {
         this.id = id;
     }
 
-    public String getTittle() {
-        return tittle;
+    public String gettitle() {
+        return title;
     }
 
-    public void setTittle(String tittle) {
-        this.tittle = tittle;
+    public void settitle(String title) {
+        this.title = title;
     }
 
     public String getDescription() {
@@ -88,6 +93,10 @@ public class Resource {
 
     public void setOffer(Offer offer) {
         this.offer = offer;
+    }
+
+    public List<Section> getSections() {
+        return sections;
     }
 
     @Override
