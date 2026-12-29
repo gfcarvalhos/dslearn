@@ -28,3 +28,6 @@ INSERT INTO tb_resource (title, description, position, img_uri, type, offer_id) 
 INSERT INTO tb_section (title, description, position, img_uri, resource_id, prerequisite_id) VALUES ('Capítulo 1', 'Inicio das atividades', 1, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNw9-P3k2Nvdx_j2_0lcWlGFb5BujTcU7oaxoY-I2xqw&s=10', 1, null);
 INSERT INTO tb_section (title, description, position, img_uri, resource_id, prerequisite_id) VALUES ('Capítulo 2', 'Atividades', 2, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNw9-P3k2Nvdx_j2_0lcWlGFb5BujTcU7oaxoY-I2xqw&s=10', 1, 1);
 INSERT INTO tb_section (title, description, position, img_uri, resource_id, prerequisite_id) VALUES ('Capítulo 3', 'Fim das atividades', 3, 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNw9-P3k2Nvdx_j2_0lcWlGFb5BujTcU7oaxoY-I2xqw&s=10', 1, 2);
+
+INSERT INTO tb_enrollment (user_id, offer_id, enroll_moment, refund_moment, available, only_update) VALUES (1, 1, '2020-11-21T03:00:00Z', null, true, false);
+INSERT INTO tb_enrollment (user_id, offer_id, enroll_moment, refund_moment, available, only_update) VALUES (2, 1, '2020-11-21T03:00:00Z', null, true, false);
